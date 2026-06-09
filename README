@@ -1,0 +1,37 @@
+# Iris Flower Classification
+
+## Objective
+
+Build a machine learning model to classify Iris flowers into three species:
+
+* Setosa
+* Versicolor
+* Virginica
+
+## Dataset
+
+Iris Dataset from Scikit-Learn.
+
+## Algorithm Used
+
+Random Forest Classifier
+
+## Steps Performed
+
+1. Loaded the dataset
+2. Split data into training and testing sets
+3. Trained a Random Forest model
+4. Made predictions
+5. Evaluated model performance
+
+## Result
+
+The model achieved approximately 100% accuracy on the test dataset.
+
+## Technologies Used
+
+* Python
+* Pandas
+* Matplotlib
+* Scikit-Learn
+* Jupyter Notebook
